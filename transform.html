@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            background-color: brown;
+            border: 1px solid black;
+            /*transform: translate(50px,100px);
+            transform: rotate(20deg);
+            transform: scale(1.5,1.5);
+            transform: skew(20deg,20deg);
+            transition: width 2s, height 2s, background-color 2s;*/
+            animation-name: myAnimation;
+            animation-duration: 4s;
+        }
+        div:hover{
+            width: 400px;
+            height: 400px;
+            background-color: rgb(64, 33, 125);
+            transform: rotate(110deg);
+        }
+        @keyframes myAnimation {
+            0%{
+                background-color: rgb(255, 147, 85) ;
+                transform: translate(0px,0px);
+            }
+             25%{
+                background-color: rgb(25, 165, 15) ;
+                transform: translate(100px,100px);
+            }
+             50%{
+                background-color: rgb(144, 66, 119) ;
+                transform: translate(200px,200px);
+            }
+             100%{
+                background-color: rgb(96,195,255) ;
+                transform: translate(300px,300px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit.Repudiandae accusamus tempore deleniti qui! Amet totam odit ab similique eius! Enim omnis natus eveniet atque culpa cum minus quod fugiat fuga.
+    </div>
+</body>
+</html>
